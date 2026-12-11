@@ -64,6 +64,14 @@ Once connected, try requests such as:
 - "Summarize this Perception session."
 - "Show the agent activity and outputs for this session."
 
+- "Use Perception to investigate incident [incident ID] and summarize what happened and the recommended next steps."
+- "Use Perception to triage alert [alert ID] and summarize what happened and the recommended next steps."
+- "Use Perception to analyze this article: [The global socket: how threat actors are weaponizing GSocket for stealthy C2](https://www.microsoft.com/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/)"
+- "Review my recent Perception investigations and summarize the most important findings."
+Replace `[incident ID]` and `[alert ID]` with the identifiers you want to investigate.
+
+For more examples, see [Test your added tools with sample prompts](https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-mcp#test-your-added-tools-with-sample-prompts).
+
 Starting a playbook creates a session and initiates work. Review the selected playbook and its required inputs before starting it.
 
 ## Learn more
