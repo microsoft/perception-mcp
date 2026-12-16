@@ -80,6 +80,13 @@ Starting a playbook creates a session and initiates work. Review the selected pl
 - [Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/com.microsoft%2Fperception/versions/latest)
 - [Model Context Protocol](https://modelcontextprotocol.io/)
 
+## License
+
+Microsoft and any contributors grant you a license to the documentation
+and other content in this repository under the
+[Creative Commons Attribution 4.0 International Public License](https://creativecommons.org/licenses/by/4.0/legalcode).
+See [LICENSE](LICENSE).
+
 ## Trademarks
 
 This project may contain trademarks or logos for projects, products, or services.
