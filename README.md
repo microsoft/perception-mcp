@@ -34,6 +34,38 @@ https://perception.microsoft.com/mcp/
 
 Complete any authentication steps requested by the client. Configuring the endpoint does not itself grant access to Perception.
 
+## Access prerequisites
+
+Perception MCP requires an eligible organization that has completed
+Microsoft Perception setup. Adding this server from the registry does
+not grant access to Perception.
+
+Before connecting:
+
+- **Organization eligibility:** Your tenant needs at least one supported
+  Microsoft Defender P2 workload. See the current
+  [licensing and availability requirements](https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-get-started#licensing-and-availability).
+- **Organization setup:** Ask your organization's Security Administrator
+  to complete
+  [Perception onboarding](https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-get-started),
+  including pay-as-you-go billing, connecting security workloads, and
+  setting up the agents you intend to use.
+- **Account and permissions:** Sign in with your organization's Microsoft
+  Entra account. You need the permissions required by the relevant agents,
+  including run access to start sessions and view access to inspect their
+  activity and outputs. Ask your administrator to confirm your access using
+  [Permissions and access in Perception](https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-permissions).
+  The Security Administrator role is required for organization setup,
+  not for every user running an agent.
+- **Client sign-in:** Use a supported MCP client and complete its Microsoft
+  authentication prompts with the account authorized for your organization.
+  Follow the
+  [Perception MCP client setup guides](https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-mcp#add-microsoft-perception-mcp-tools)
+  for client-specific instructions.
+
+If your organization hasn't enabled Perception, contact your security
+administrator to arrange onboarding before configuring the MCP connection.
+
 ### Visual Studio Code
 
 Add this server entry to `.vscode/mcp.json` in your workspace, merging it with any existing server configuration:
